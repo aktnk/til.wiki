@@ -53,11 +53,11 @@
   * Administration>UsersからAdminパスワードを変更
 * DigitalOceanに設定したFirewallsでCUSTOMを指定し、自宅IPアドレスからZabbix Serverのポート10051へのアクセスを許可
 * 取得しているドメインを使い、Zabbix Serverにhttpsでアクセスできるようにする
-  * (Googleドメイン管理コンソール)[https://admin.google.com/ac/domains/manage]へ行き、DNSコンソールへアクセスする
+  * [Googleドメイン管理コンソール](https://admin.google.com/ac/domains/manage)へ行き、DNSコンソールへアクセスする
   * DNSにZabbix ServerのPublicIPアドレスに、Aレコードとして、ホスト名をして、http://(ホスト名).(保有しているドメイン名)でアクセスできるようにする
     * ブラウザからhttp://(ホスト名).(保有しているドメイン名)/zabbix にアクセスし、表示されることを確認する
   * httpsでアクセスできるようにする
-    * (https://certbot.eff.org/)[https://certbot.eff.org/instructions?ws=apache&os=ubuntufocal]に行き、環境に合わせてOSとWebサーバを指定
+    * [https://certbot.eff.org/](https://certbot.eff.org/instructions?ws=apache&os=ubuntufocal) に行き、環境に合わせてOSとWebサーバを指定
     * 表示に合わせてCertBotをインストールする
       ```
       # snap install --classic certbot
