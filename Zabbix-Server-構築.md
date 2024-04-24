@@ -5,6 +5,7 @@
   * 作成した公開鍵をDroplets作成画面のSSH Keyのコピー＆ペースト
   * MANAGE>NetworkからFirewallsを設定
     * ISPから割り当てられた自宅のIPアドレスから、SSH、HTTPのアクセスを許可
+
 ## Zabbix 6.0 LTSのインストール
 * WSLのUbuntuからsshコマンドでUbuntu Serverに接続
   ```
@@ -66,3 +67,7 @@
       ```
     * DigitalOceanのfirewallsで自宅のIPアドレスからHTTPSアクセスを許可する
     * ブラウザからhttps://(ホスト名).(保有しているドメイン名)/zabbix にアクセスし、表示されることを確認する
+
+## 利用サービス
+* DigitalOcean クラウドサービスを利用しています。
+  [![DigitalOcean Referral Badge](https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg)](https://www.digitalocean.com/?refcode=3d761d2a1479&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge)
