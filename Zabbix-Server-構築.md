@@ -1,6 +1,6 @@
 # Zabbix Server 構築
 ## Ubuntu Serverの準備
-* DigitalOceanのクラウドサービスの Droplets を使い、2 GB Memory / 1 Intel vCPU / 70 GB Disk / SFO3 - Ubuntu 20.04 LTSでサーバ立ち上げ
+* [DigitalOceanのクラウドサービス](https://m.do.co/c/3d761d2a1479)の Droplets を使い、2 GB Memory / 1 Intel vCPU / 70 GB Disk / SFO3 - Ubuntu 20.04 LTSでサーバ立ち上げ
   * WSL上のUbuntuにて、ssh-keygenコマンドを使い、SSHキーペア作成
   * 作成した公開鍵をDroplets作成画面のSSH Keyのコピー＆ペースト
   * MANAGE>NetworkからFirewallsを設定
@@ -69,5 +69,5 @@
     * ブラウザからhttps://(ホスト名).(保有しているドメイン名)/zabbix にアクセスし、表示されることを確認する
 
 ## 利用サービス
-* DigitalOcean クラウドサービスを利用しています。
+* [DigitalOcean クラウドサービス](https://m.do.co/c/3d761d2a1479)を利用しています。
   [![DigitalOcean Referral Badge](https://web-platforms.sfo2.cdn.digitaloceanspaces.com/WWW/Badge%202.svg)](https://www.digitalocean.com/?refcode=3d761d2a1479&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge)
