@@ -9,3 +9,11 @@ Zabbix Agentをインストールした自宅のWindows 11 PCのイベントロ�
     * Update interval:15s
     * History storage period:Storage period:30d
   * [Add]ボタンを押す
+* 監視したいWindows PCに対するアイテムのトリガーを設定する
+  * Congifuration > Hostで対象のWindows PC欄のTriggersをクリックする
+  * 表示された画面で[Create Trigger]ボタンを押し、下記項目を入力する
+    * Name:system-event-error
+    * Severity:High
+    * Expression:logseverity(/(WindowsPCのHostname)/eventlog[System,"Error"])>=3
+  * [Add]ボタンを押す
+
