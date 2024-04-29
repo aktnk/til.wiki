@@ -12,6 +12,7 @@
     * Zabbix server IP/DNS:(ZabbixServerのDNS名)
     * Agent Listen Port:10050
     * Server or Proxy for active checks:(Zabbix ProxyのローカルIPアドレス)
+      (注)Zabbix Proxyを複数指定する場合、"(IPアドレス1),(IPアドレス2)"とカンマ区切りで入力することで指定可能。
 * Zabbix Serverに監視対象のWindowsPCを登録する
   * ブラウザでZabbix Serverにアクセスし、Configration>Hostsを選択する
   * 表示されたページの右上にある[Create host]ボタンを押し、下記項目を設定する
