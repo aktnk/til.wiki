@@ -23,6 +23,12 @@ Internet Service Providerを使いインターネットに接続している自�
     # service zabbix-proxy status
     # systemctl enable zabbix-proxy.service
     ```
+  * zabbix-proxy.serviceの自動起動設定確認:enabledと表示されること
+    ```
+    # systemctl is-enable zabbix-proxy.service
+    enabled
+    #
+    ```
 * Zabbox ProxyをZabbix Serverに登録します。
   * ブラウザでZabbix Serverにアクセスする
   * Administration>Proxiesを選択し、[Create Proxy]ボタンを押す
