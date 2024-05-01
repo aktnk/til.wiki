@@ -1,5 +1,10 @@
 Zabbix Serverと同じVPCネットワークにたと上げたUbuntu 20.04LTSサーバのログ監視を行う。
 * 当該ホストに監視アイテムを登録する。
+  * zabbix-agentの実行ユーザzabbixが、今回監視するログファイル`/var/log/syslog`にアクセスできるよう、admグループに所属させた後にzabbix-agentを再起動する。
+    ```
+    # usermod -a -G adm zabbix
+    # service zabbix-agent restart
+    ```
   * Configuration > Hosts を選択し表示されたホストの中から該当するホスト欄に表示されたItemsを選択する。
   * 表示されたページの右上にある[Crate Item]ボタンを押し、下記項目を入力する。
     * Name:(監視アイテムの名前)
