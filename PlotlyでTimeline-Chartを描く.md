@@ -1,6 +1,8 @@
 一日のうちどの時間帯だけ利用しているか見える化したい。調べてみると、PythonのPlotlyが提供するtimelineを使うでグラフ化できそう。
 * [plotly.express.timeline](https://plotly.com/python-api-reference/generated/plotly.express.timeline.html#plotly.express.timeline)にAPIの説明あり
-* 表示する[グラフについて設定](https://plotly.com/python-api-reference/generated/plotly.graph_objects.layout.xaxis.html)を変更することで、軸目盛の位置、軸の太さ等いろいろ変更できる
+* 表示するグラフについて設定を変更(https://plotly.com/python-api-reference/generated/plotly.graph_objects.layout.xaxis.html)を変更することで、軸目盛の位置、軸の太さ等いろいろ変更できる
+  * [x軸の設定](https://plotly.com/python-api-reference/generated/plotly.graph_objects.layout.xaxis.html)
+  * [y軸の設定](https://plotly.com/python-api-reference/generated/plotly.graph_objects.layout.yaxis.html)
 * 使い方
   * Plotlyモジュールをインストール
     ```
