@@ -31,7 +31,7 @@
     * Templates:"Linux by Zabbix agent"を選択
     * Groups:"Linux Servers"を選択
     * InterfacesでAddボタンを押し、Agentを選択後下記を入力
-      * IP address:(自マシンのプライベートIPアドレス)を入力
+      * IP address:(zabbix agentをインストールしたマシンのプライベートIPアドレス)を入力
       * Connect to:"IP"
       * Port:"10050"
     * Addボタンを押す
