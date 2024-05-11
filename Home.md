@@ -5,5 +5,7 @@
   * [dataframe中のカラムの型を変換する](https://github.com/aktnk/til/wiki/dataframe%E4%B8%AD%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%A0%E3%81%AE%E5%9E%8B%E3%82%92%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B)
 * Plotly
   * [PlotlyでTimeline Chartを描く](https://github.com/aktnk/til/wiki/Plotly%E3%81%A7Timeline-Chart%E3%82%92%E6%8F%8F%E3%81%8F)
-* [Ubuntu](https://github.com/aktnk/til/wiki/Ubuntu)
+* Ubuntu
+  * [Ubuntu 22.04 LTS serverのTimezoneを変更する](https://github.com/aktnk/til/wiki/Ubuntu-22.04-LTS-server%E3%81%AETimezone%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)
+  * [稼働している Linux のディストリビューションやバージョン、アーキテクチャを確認する](https://github.com/aktnk/til/wiki/%E7%A8%BC%E5%83%8D%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B-Linux-%E3%81%AE%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%84%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E3%80%81%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B)
 * [Zabbix](https://github.com/aktnk/til/wiki/Zabbix)
