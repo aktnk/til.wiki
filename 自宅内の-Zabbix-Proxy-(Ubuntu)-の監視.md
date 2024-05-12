@@ -36,5 +36,6 @@
       * IP address:127.0.01 # zabbix agentをインストールしたマシンのプライベートIPアドレスを入力
       * Connect to:"IP"
       * Port:"10050"
+    * Monitored by proxy:(設定済みのZabbix Proxyを指定する)
     * Addボタンを押す
   * Hostsの一覧に今回設定したUbuntu Serverが表示されること、Status欄:Enabledと表示されること、しばらくするとAvailability:ZBXと表示されることを確認する
