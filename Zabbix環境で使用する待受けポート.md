@@ -3,4 +3,4 @@
 * Zabbix Proxy は 10051 ポートで Zabbix Agent から Acctive Chack の通信を受ける
 * Zabbix Agent は 10050 ポートで Zabbix Server や Zabbix Proxy から Paasive Check の通信を受ける
 
-![zabbix_memo](https://github.com/aktnk/til/assets/13390370/a446dd12-aa56-4a5d-8461-03361708a671)
+![zabbix_memo](https://github.com/aktnk/til/assets/13390370/8efe41ec-0aa2-49fc-9c01-3e0a164c6031)
