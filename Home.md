@@ -13,4 +13,4 @@
   * [Ubuntu 24.04 LTS serverのNote PCを閉じてもスリープさせない](https://github.com/aktnk/til/wiki/Ubuntu-Note-PC%E3%82%92%E9%96%89%E3%81%98%E3%81%A6%E3%82%82%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%97%E3%81%95%E3%81%9B%E3%81%AA%E3%81%84)
 * [Zabbix](https://github.com/aktnk/til/wiki/Zabbix)
 * Cloud Hosting Service
-  * DigitalOcean解約手順
+  * [DigitalOcean解約手順](https://github.com/aktnk/til/wiki/DigitalOcean%E8%A7%A3%E7%B4%84%E6%89%8B%E9%A0%86)
