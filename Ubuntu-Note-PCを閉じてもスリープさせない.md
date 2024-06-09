@@ -1,0 +1,10 @@
+Note PCにインストールしたUbuntu ServerにSSHでログイン中、当該Note PCを閉じると入力を受け付けなくなってしまいます。
+スリープしている可能性があるので、スリープさせないように設定します。
+* `/etc/systemd/logind.conf`を開き、`HandleLidSwitch`について記載している行を探し、`HandleLidSwitch=ignore`と変更します。
+   ```
+   HanleLigSwitch=ignore
+   ```
+* そして、`systemd-logind`サービスを再起動します
+   ```
+   $ sudo systemctl restart systemd-logind.service
+   ```
