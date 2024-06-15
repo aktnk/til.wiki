@@ -25,7 +25,7 @@ Internet Service Providerを使いインターネットに接続している自�
     ```
   * zabbix-proxy.serviceの自動起動設定確認:enabledと表示されること
     ```
-    # systemctl is-enable zabbix-proxy.service
+    # systemctl is-enabled zabbix-proxy.service
     enabled
     #
     ```
