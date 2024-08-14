@@ -2,7 +2,7 @@
 
 * [JavaScript](https://github.com/aktnk/til/wiki/JavaScript)
 * Kubernetes
-  * install
+  * [WSL2 Ubuntu20.04LTSにkubectlとkindをインストール](https://github.com/aktnk/til/wiki/WSL2-ubuntu-20.04LTS-%E3%81%AB-kubectl-%E3%81%A8-kind-%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)
 * Pandas
   * [dataframe中のカラムの型を変換する](https://github.com/aktnk/til/wiki/dataframe%E4%B8%AD%E3%81%AE%E3%82%AB%E3%83%A9%E3%83%A0%E3%81%AE%E5%9E%8B%E3%82%92%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B)
 * Plotly
