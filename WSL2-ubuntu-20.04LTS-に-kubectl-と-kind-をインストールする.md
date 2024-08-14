@@ -33,3 +33,22 @@
   ```
 
 ## kind のインストール
+
+[https://kind.sigs.k8s.io/docs/user/quick-start/#installing-from-release-binaries](https://kind.sigs.k8s.io/docs/user/quick-start/#installing-from-release-binaries)の記述に従い、kindのバイナリーをインストールする。なお、go 1.16以上がインストールされていれば、`go install sigs.k8s.io/kind@v0.23.0`とすることでkindをインストール可能であるが、Ubuntu20.04LTSでgo 1.13のため、バイナリーをインストールすることとした。
+
+* kindの最新版（v0.23.0）のバイナリのダウンロードとインストール
+  ```
+  $ [ $(uname -m) = x86_64 ] && curl -Lo ./kind https://kind.sigs.k8s.io/dl/v0.23.0/kind-linux-amd64
+    % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                   Dload  Upload   Total   Spent    Left  Speed
+  100    97  100    97    0     0    243      0 --:--:-- --:--:-- --:--:--   243
+    0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  100 6381k  100 6381k    0     0  2707k      0  0:00:02  0:00:02 --:--:-- 8974k
+  $ chmod +x ./kind
+  $ sudo mv ./kind /usr/local/bin/kind
+  ```
+* kindの動作確認
+  ```
+  $ kind version
+  kind v0.23.0 go1.21.10 linux/amd64
+  ```
