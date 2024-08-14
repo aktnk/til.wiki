@@ -5,7 +5,7 @@
 
 ## 設定手順
 
-* `.bashrc` に `kubectl completion bash` の実行結果を追加する
+* [https://kubernetes.io/docs/reference/kubectl/quick-reference/#bash](https://kubernetes.io/docs/reference/kubectl/quick-reference/#bash)に従い、`.bashrc` に `kubectl completion bash` の実行結果を追加する
 
   ```
   $ source <(kubectl completion bash)
