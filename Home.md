@@ -1,5 +1,8 @@
 # Welcome to the til wiki!
 
+* RDBMS
+  * SQLite
+    * [UbuntuでSQLiteを使う](https://github.com/aktnk/til/wiki/CLI%E3%81%A7SQLite%E3%82%92%E4%BD%BF%E3%81%86)
 * [JavaScript](https://github.com/aktnk/til/wiki/JavaScript)
 * Kubernetes
   * [WSL2 Ubuntu20.04LTSにkubectlとkindをインストール](https://github.com/aktnk/til/wiki/WSL2-ubuntu-20.04LTS-%E3%81%AB-kubectl-%E3%81%A8-kind-%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)
