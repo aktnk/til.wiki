@@ -23,5 +23,5 @@
 * [Zabbix](https://github.com/aktnk/til/wiki/Zabbix)
 * Cloud Hosting Service
   * [DigitalOcean解約手順](https://github.com/aktnk/til/wiki/DigitalOcean%E8%A7%A3%E7%B4%84%E6%89%8B%E9%A0%86)
-* [その他]
+* その他
   * [SHA256SUMの計算方法](https://github.com/aktnk/til/wiki/SHA256SUM%E3%81%AE%E8%A8%88%E7%AE%97)
