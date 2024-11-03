@@ -27,6 +27,7 @@
    ![check_save_clicked](https://github.com/user-attachments/assets/9b498d22-8a30-4a5c-b033-814c00317c30)
 1. Start record画面が表示されるので、[Presets]ボタンを押し、先ほど定義したタグを選択する
 
+
 1. 
 
 
