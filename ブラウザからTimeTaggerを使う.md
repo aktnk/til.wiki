@@ -83,7 +83,7 @@
             - TIMETAGGER_LOG_LEVEL=info
             - TIMETAGGER_CREDENTIALS=user1:$$2a$$08$$XWPHsJp2HjhI7eeX7332zuAV8wTkpZmylKyltMwTf54hyGZgq4zOu # ここを3つ目の資格情報文字列を指定する
       ```
-1. ブラウザで"localhost:8080/"にアクセスし、Loginのユーザ名・パスワードに先に設定したユーザ
+1. ブラウザで"localhost:8080/"にアクセスし、Loginのユーザ名・パスワードに先に設定したユーザ名・パスワードを入力し、[Submit]ボタンを押せば新しいユーザでログインできる
    ![new_user](https://github.com/user-attachments/assets/6b39447c-c249-41b9-b77c-147dd5eb2509)
-名・パスワードを入力し、[Submit]ボタンを押せば新しいユーザでログインできる
+
    
