@@ -20,10 +20,6 @@
   Last login: Fri Oct 25 21:47:46 JST 2024 on tty1
   root@pve:~#
   ```
-
-## 参照
-
-* [https://syncbricks.com/how-to-configure-proxmox-additional-storage/](https://syncbricks.com/how-to-configure-proxmox-additional-storage/)
 * /dev/sdeに1つのパーティションを作成
   ```
   root@pve:~# sgdisk -N 1 /dev/sde
@@ -104,3 +100,7 @@
   * ボリュームグループ:proxvg
   * Thin Pool:proxthin
   ![image](https://github.com/user-attachments/assets/3851b044-da83-43fc-98bc-8a7c22776068)
+
+## 参照
+
+* [https://syncbricks.com/how-to-configure-proxmox-additional-storage/](https://syncbricks.com/how-to-configure-proxmox-additional-storage/)
