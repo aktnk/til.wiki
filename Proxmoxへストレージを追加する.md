@@ -94,11 +94,14 @@
   * ID:vz
   * ディレクトリ:/media/vz
   * 内容:全選択
-  ![image](https://github.com/user-attachments/assets/8a2c1bb7-c4ef-48bc-b1be-8225f3da86d0)
+
+  ![image](https://github.com/user-attachments/assets/e30fbbf1-de67-44b4-9d6b-0bc4b2324899)
+
 * [データセンター]>[ストレージ]>[追加]>[LVM-Thin]を選択後、下記を指定して、[OK]ボタンを押す
   * ID:proxthin
   * ボリュームグループ:proxvg
   * Thin Pool:proxthin
+
   ![image](https://github.com/user-attachments/assets/3851b044-da83-43fc-98bc-8a7c22776068)
 
 ## 参照
