@@ -12,7 +12,8 @@
   * [PowerQueryエディタでデータ編集](https://github.com/aktnk/til/wiki/PowerQuery%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF%E3%81%A7%E3%83%87%E3%83%BC%E3%82%BF%E7%B7%A8%E9%9B%86)
   * [DAX-COUNTに関する関数](https://github.com/aktnk/til/wiki/DAX%E2%80%90COUNT%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E6%95%B0)
   * [DAX-FILTERに関する関数](https://github.com/aktnk/til/wiki/DAX%E2%80%90FILTER%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E6%95%B0)
-  * [新しい列（計算列）の作成](https://github.com/aktnk/til/wiki/%E6%96%B0%E3%81%97%E3%81%84%E5%88%97%EF%BC%88%E8%A8%88%E7%AE%97%E5%88%97%EF%BC%89%E3%81%AE%E4%BD%9C%E6%88%90)
+  * [新しい列（計算列）の作成(https://github.com/aktnk/til/wiki/%E6%96%B0%E3%81%97%E3%81%84%E5%88%97%EF%BC%88%E8%A8%88%E7%AE%97%E5%88%97%EF%BC%89%E3%81%AE%E4%BD%9C%E6%88%90)
+  * [日付文字列"dd‐mmm‐yyを正しく日付に変換する](https://github.com/aktnk/til/wiki/%E6%97%A5%E4%BB%98%E6%96%87%E5%AD%97%E5%88%97%22dd%E2%80%90mmm%E2%80%90yy%E3%82%92%E6%AD%A3%E3%81%97%E3%81%8F%E6%97%A5%E4%BB%98%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B)
 * Proxmox
   * [ディスクを追加する](https://github.com/aktnk/til/wiki/Proxmox%E3%81%B8%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
 * RDBMS
