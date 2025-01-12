@@ -14,6 +14,7 @@
   * [DAX-FILTERに関する関数](https://github.com/aktnk/til/wiki/DAX%E2%80%90FILTER%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%96%A2%E6%95%B0)
   * [新しい列（計算列）の作成](https://github.com/aktnk/til/wiki/%E6%96%B0%E3%81%97%E3%81%84%E5%88%97%EF%BC%88%E8%A8%88%E7%AE%97%E5%88%97%EF%BC%89%E3%81%AE%E4%BD%9C%E6%88%90)
   * [日付文字列"dd‐mmm‐yyを正しく日付に変換する](https://github.com/aktnk/til/wiki/%E6%97%A5%E4%BB%98%E6%96%87%E5%AD%97%E5%88%97%22dd%E2%80%90mmm%E2%80%90yy%E3%82%92%E6%AD%A3%E3%81%97%E3%81%8F%E6%97%A5%E4%BB%98%E3%81%AB%E5%A4%89%E6%8F%9B%E3%81%99%E3%82%8B)
+  * [SPOから読み込んだ日時のズレ対策](https://github.com/aktnk/til/wiki/SPO%E3%83%AA%E3%82%B9%E3%83%88%E3%81%8B%E3%82%89%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%82%93%E3%81%A0%E6%97%A5%E6%99%82%E3%81%AE%E3%82%BA%E3%83%AC%E5%AF%BE%E7%AD%96)
   * [補完関係にある2つの列を1つの列にする](https://github.com/aktnk/til/wiki/%E8%A3%9C%E5%AE%8C%E9%96%A2%E4%BF%82%E3%81%AB%E3%81%82%E3%82%8B2%E3%81%A4%E3%81%AE%E5%88%97%E3%82%921%E3%81%A4%E3%81%AE%E5%88%97%E3%81%AB%E3%81%99%E3%82%8B)
 * Proxmox
   * [ディスクを追加する](https://github.com/aktnk/til/wiki/Proxmox%E3%81%B8%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%82%B8%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
