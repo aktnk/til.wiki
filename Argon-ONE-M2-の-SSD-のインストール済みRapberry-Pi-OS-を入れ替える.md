@@ -64,3 +64,10 @@
    * 再起動するか確認メッセージが表示されるので、<Yes>を選択し[Enter]する
    ```
 * 何度か再起動しSSDからRaspberry Pi OSが起動する
+
+## 参考サイト
+
+* [Raspberry Pi 4のケースをArgon ONE M.2にしてみました](https://aloseed.com/it/argon_one_m_2/)
+* [Raspberry Pi OS Tips](https://aloseed.com/it/ras_pi_tips/)
+* [Raspberry Pi OS software](https://www.raspberrypi.com/software/)
+* [Argon ONE M2インストールガイド](https://argon40.com/blogs/argon-resources/argon-one-m-2-case-installation-guide)
