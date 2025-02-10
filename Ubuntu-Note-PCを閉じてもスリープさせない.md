@@ -2,7 +2,7 @@ Note PCにインストールしたUbuntu Server 24.04 LTS　に SSH でログイ
 スリープしている可能性があるので、スリープさせないように設定します。
 * `/etc/systemd/logind.conf`を開き、`HandleLidSwitch`について記載している行を探し、`HandleLidSwitch=ignore`と変更します。
    ```
-   HanleLigSwitch=ignore
+   HandleLigSwitch=ignore
    ```
 * そして、`systemd-logind`サービスを再起動します
    ```
