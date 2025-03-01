@@ -89,4 +89,8 @@
     ✔ Container node-red   Started                                                                                    0.5s
     ✔ Container influxdb2  Started                                                                                    0.5s
    $
-   ``` 
+   ```
+## 参考
+
+* [Docker Hub : Node-RED](https://hub.docker.com/r/nodered/node-red)
+* [Node-RED : Running under Docker](https://nodered.org/docs/getting-started/docker#docker-stack--docker-compose)
