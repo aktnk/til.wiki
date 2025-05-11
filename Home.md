@@ -9,6 +9,8 @@
 * MQTT
   * [mosquittoでJSONをpublishする](https://github.com/aktnk/til/wiki/mosquitto%E3%81%A7JSON%E3%82%92publish%E3%81%99%E3%82%8B)
   * [Node-REDでmqttをsubscribeする](https://github.com/aktnk/til/wiki/Node%E2%80%90RED-%E3%81%A7-mqtt-%E3%82%92-subscribe-%E3%81%99%E3%82%8B)
+* nxinx
+  * [nginxサービスの作動状況を確認する](https://github.com/aktnk/til/wiki/nginx-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%81%AE%E4%BD%9C%E5%8B%95%E7%8A%B6%E6%B3%81%E7%A2%BA%E8%AA%8D)
 * Node-RED
   * [Node-REDでmqttをsubscribeする](https://github.com/aktnk/til/wiki/Node%E2%80%90RED-%E3%81%A7-mqtt-%E3%82%92-subscribe-%E3%81%99%E3%82%8B)
   * [Node‐RED の 管理者パスワードを変更する](https://github.com/aktnk/til/wiki/Node%E2%80%90RED-%E3%81%AE-%E7%AE%A1%E7%90%86%E8%80%85%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)
