@@ -1,6 +1,7 @@
 ## 実現したいこと
 
-minikubeを使い、Kubernetesクラスターを起動する
+* minikubeを使い、Kubernetesクラスタを起動・停止する
+
 
 **(前提条件)**
 * docker がインストールされ、使用可能な状態であること
@@ -95,7 +96,7 @@ minikubeを使い、Kubernetesクラスターを起動する
    $
    ```
 
-## Kubernetesクラスターを起動する
+## Kubernetesクラスタを起動する
 
 1. kubernetesのバージョンを先にインストールしたkubectlのバージョンに合わせて起動
    ```
