@@ -127,3 +127,14 @@ minikubeを使い、Kubernetesクラスターを起動する
    Server Version: v1.33.0
    $
    ```
+
+## Kubernetes クラスタを停止する
+
+1. `minikube stop`で停止
+   ```
+   $ minikube stop
+   ✋  Stopping node "minikube"  ...
+   🛑  Powering off "minikube" via SSH ...
+   🛑  1 node stopped.
+   $
+   ```
