@@ -1,6 +1,5 @@
-* uv を使い python のプロジェクトを作成する
-   
-  `uv init (プロジェクト名)`を実行すると、(プロジェクト名)のフォルダが作成され、プロジェクト用にファイルが生成される
+## uv を使い python のプロジェクトを作成する
+   * `uv init (プロジェクト名)`を実行すると、(プロジェクト名)のフォルダが作成され、プロジェクト用にファイルが生成される
    ```
    PS D:\projects> uv init sample-project
    Initialized project `sample-project` at `D:\projects\sample-project`
