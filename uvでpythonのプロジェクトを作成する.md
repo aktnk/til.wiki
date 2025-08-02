@@ -10,11 +10,11 @@
    
    Mode                 LastWriteTime         Length Name
    ----                 -------------         ------ ----
-   -a----        2025/08/02     16:47            109 .gitignore
-   -a----        2025/08/02     16:47              5 .python-version
-   -a----        2025/08/02     16:47             92 main.py
-   -a----        2025/08/02     16:47            160 pyproject.toml
-   -a----        2025/08/02     16:47              0 README.md
+   -a----        2025/08/02     16:47            109 .gitignore      => git登録用に用意される
+   -a----        2025/08/02     16:47              5 .python-version => pythonのバージョンが登録される
+   -a----        2025/08/02     16:47             92 main.py         => サンプルにmain.pyが生成される
+   -a----        2025/08/02     16:47            160 pyproject.toml  => プロジェクトの情報が定義される
+   -a----        2025/08/02     16:47              0 README.md       => 空のREADME.mdが生成される
    
    PS D:\projects\sample-project>
    ```
