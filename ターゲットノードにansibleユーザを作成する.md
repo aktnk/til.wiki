@@ -4,12 +4,12 @@
 
 ## 前提条件
 
-* ターゲットホスト: Raspberry Pi 5
+* ターゲットホスト(マネージドノード): Raspberry Pi 5
 * OS: Raspberry Pi OS(64bit) Kernel version 6.12
 
 ## 手順
 
-### ターゲットホスト（raspberry pi)
+### ターゲットホスト（マネージドノード）：raspberry pi
 
 1. ansibleユーザー作成
    ```
@@ -40,7 +40,7 @@
    $
    ```
 
-### コントロールノード（WSL2 ubuntu）
+### コントロールノード：WSL2 ubuntu
 
 1. ssh鍵生成
    ```
