@@ -4,7 +4,7 @@
 
 ### 経緯
 
-* Ansibleのドキュメント[Installing Ansible on Ubuntu](https://docs.ansible.com/ansible/latest/installation_guide/installation_distros.html#installing-ansible-on-ubuntu)に従い、`PPA`を使いインストールして使っていた。
+* [Ansibleをインストールする](https://github.com/aktnk/til/wiki/Ansible-%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)に記載したように、Ansibleのドキュメント[Installing Ansible on Ubuntu](https://docs.ansible.com/ansible/latest/installation_guide/installation_distros.html#installing-ansible-on-ubuntu)に従い、`PPA`を使いインストールして使っていた。
 * Unbuntu24.04LTS環境にAnsibleを使い、Docker環境のインストールを実施したところ、CustomHPPTConnectionでcert_fileに関するエラーが発生してDockerのインストールが途中で止まってしまう。
 
 ### 原因
